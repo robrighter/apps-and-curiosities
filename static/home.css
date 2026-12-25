@@ -428,6 +428,31 @@ a:hover { color: var(--accent-strong); text-decoration: underline; }
   transform: translate(2px, -2px);
 }
 
+/* Ships at Sea */
+.ships-feature,
+.ships-feature:hover,
+.ships-feature:visited {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 43% 1fr;
+  align-items: stretch;
+  overflow: hidden;
+  background: #0e2434;
+  color: #fffaf0;
+  padding: 0;
+  gap: 0;
+}
+.ships-feature img { width: 100%; height: 100%; object-fit: cover; }
+.ships-feature > div { padding: clamp(24px, 4vw, 46px); align-self: center; }
+.ships-feature h3 { font: 500 clamp(32px, 4vw, 46px)/1.1 Georgia, serif; }
+.ships-feature p { margin: 14px 0 22px; color: #d5e1ec; font-size: 16px; line-height: 1.6; }
+.ships-feature .btn { background: #f1d19a; color: #112636; }
+.ships-feature:hover .btn { background: #fff0ce; }
+@media (max-width: 760px) {
+  .ships-feature, .ships-feature:hover, .ships-feature:visited { grid-template-columns: 1fr; }
+  .ships-feature img { height: auto; }
+}
+
 /* ─── Curiosities ─── */
 
 .section--curiosities {
